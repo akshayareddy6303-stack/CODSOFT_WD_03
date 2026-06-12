@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Interactive Math Matrix Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-wrapper">
+        <div class="calc-screen">
+            <div class="history-stream" id="historyStream">0</div>
+            <div class="main-display">
+                <span class="active-val" id="mainDisplay">0</span>
+            </div>
+            <div class="status-indicator-bar">
+                <span class="indicator" id="ind-live">LIVE</span>
+                <span class="indicator" id="ind-op">READY</span>
+            </div>
+        </div>
+
+        <div class="calc-btn-grid">
+            
+            <button class="grid-btn functional-btn" onclick="clearAll()">AC</button>
+            <button class="grid-btn functional-btn" onclick="deleteLast()">DEL</button>
+            <button class="grid-btn functional-btn" onclick="appendOperator('%')">%</button>
+            <button class="grid-btn action-btn" onclick="appendOperator('/')">÷</button>
+
+            <button class="grid-btn data-node" onclick="appendNumber('7')">7</button>
+            <button class="grid-btn data-node" onclick="appendNumber('8')">8</button>
+            <button class="grid-btn data-node" onclick="appendNumber('9')">9</button>
+            <button class="grid-btn action-btn" onclick="appendOperator('*')">×</button>
+
+            <button class="grid-btn data-node" onclick="appendNumber('4')">4</button>
+            <button class="grid-btn data-node" onclick="appendNumber('5')">5</button>
+            <button class="grid-btn data-node" onclick="appendNumber('6')">6</button>
+            <button class="grid-btn action-btn" onclick="appendOperator('-')">−</button>
+
+            <button class="grid-btn data-node" onclick="appendNumber('1')">1</button>
+            <button class="grid-btn data-node" onclick="appendNumber('2')">2</button>
+            <button class="grid-btn data-node" onclick="appendNumber('3')">3</button>
+            <button class="grid-btn action-btn" onclick="appendOperator('+')">+</button>
+
+            <button class="grid-btn data-node double-width-span" onclick="appendNumber('0')">0</button>
+            <button class="grid-btn data-node" onclick="appendNumber('.')">.</button>
+            <button class="grid-btn execute-btn" onclick="calculateResult()">=</button>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
